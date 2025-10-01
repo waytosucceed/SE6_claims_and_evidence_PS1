@@ -1,0 +1,194 @@
+{
+  "heading": "Claim and Evidence",
+  "topics": [
+    {
+      "heading": "Claim and Evidence",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "In the following passage, what is the claim?<br><p style='font-size:2rem'>Across many nations, vaccination campaigns have reduced the spread of infectious diseases. While some individuals oppose vaccines, medical data show significant decreases in measles and polio cases where immunisation rates are high. Governments argue that vaccines are essential not only for individual protection but also for community health, preventing outbreaks that endanger vulnerable populations.</p>"
+    ],
+    "options": [
+      { "text": "Vaccines have caused a rise in opposition movements." },
+      { "text": "Vaccines are essential for protecting both individuals and communities." },
+      { "text": "Governments should not interfere with personal health decisions." },
+      { "text": "Immunisation rates have no impact on disease reduction." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which is the strongest evidence supporting the following claim?<br><strong>Claim:</strong> <i>Reading fiction enhances empathy in readers.</i>"
+    ],
+    "options": [
+      { "text": "“In my opinion, novels always make people kinder.”" },
+      { "text": "“A peer-reviewed 2019 study found readers of literary fiction scored higher on empathy tests than non-readers.”" },
+      { "text": "“Some people say they feel different after reading a moving story.”" },
+      { "text": "“Stories often contain emotional events that seem relatable.”" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which piece of evidence is off-topic (in relation to the following claim)?<br><strong>Claim:</strong> <i>Public transport reduces environmental pollution.</i>"
+    ],
+    "options": [
+      { "text": "“Trains carry hundreds of passengers, reducing the number of cars on the road.”" },
+      { "text": "“Cities with extensive bus networks report lower carbon emissions.”" },
+      { "text": "“Many train stations are decorated with murals by local artists.”" },
+      { "text": "“A single tram can replace dozens of individual vehicles.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which sentence contradicts the claim?<br><strong>Claim:</strong> <i>Online learning increases student productivity.</i><br><p style='font-size:2rem'>Passage: “Online platforms allow flexible study hours and access to global resources, enabling students to manage time effectively. Surveys reveal that many learners complete courses at their own pace and with greater efficiency. Yet, dropout rates in some online courses remain higher than in traditional classes, as students often struggle with self-discipline. Proponents argue that productivity benefits outweigh the challenges.”</p>"
+    ],
+    "options": [
+      { "text": "“Students can manage time effectively.”" },
+      { "text": "“Learners complete courses at their own pace.”" },
+      { "text": "“Dropout rates in some online courses remain higher than traditional classes.”" },
+      { "text": "“Productivity benefits outweigh the challenges.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Which analysis best connects the evidence to the claim?<br><strong>Claim:</strong> Music education improves mathematical skills.<br><strong>Evidence:</strong> Students who took music lessons scored higher on problem-solving sections of standardised maths tests."
+    ],
+    "options": [
+      { "text": "Music develops patterns and structures that also train the brain to recognise mathematical relationships." },
+      { "text": "Music students are often more artistic than those who study only science subjects." },
+      { "text": "Music requires discipline and practice, which are useful in all areas of life." },
+      { "text": "Many famous mathematicians also played musical instruments in their spare time." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Read the following passage and pick the correct claim and evidence:<br><p style='font-size:2rem'>In recent years, urban cycling has increased sharply, with many cities reporting a 40% rise in daily commuters using bicycles. Advocates argue this trend improves public health by reducing obesity rates and enhancing cardiovascular fitness. While opponents point out safety concerns, health agencies confirm that cycling communities experience measurable declines in lifestyle-related diseases, suggesting cycling is not just transportation but also a preventative health strategy.</p>"
+    ],
+    "options": [
+      { "text": "<b>Claim:</b> Cycling reduces urban traffic.<br><b> Evidence:</b> Cities report a 40% rise in bicycle commuters." },
+      { "text": "<b>Claim:</b> Cycling improves public health.<br><b> Evidence:</b> Cycling communities experience measurable declines in lifestyle-related diseases." },
+      { "text": "<b>Claim:</b> Cycling is unsafe.<br><b> Evidence:</b> Opponents point out safety concerns." },
+      { "text": "<b>Claim:</b> Cycling is purely recreational.<br><b> Evidence:</b> Health agencies confirm reduced obesity rates." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which is the weakest evidence?<br><strong>Claim:</strong> <i>Social media shapes political opinions among young people.</i>"
+    ],
+    "options": [
+      { "text": "“A nationwide poll revealed that 60% of first-time voters cited social media as their main source of political information.”" },
+      { "text": "“Case studies from multiple countries show political campaigns targeting youth primarily through digital platforms.”" },
+      { "text": "“I saw my friend change his vote after watching a video on social media.”" },
+      { "text": "“Scholars argue that algorithms amplify political content for younger audiences.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Read the passage below and pick the sentence that contradicts the following claim:<br><strong>Claim:</strong> <i>Renewable energy lowers electricity costs for households.</i><br><p style='font-size:2rem'>Countries investing heavily in wind and solar power report declining long-term energy costs for consumers. Families save money as reliance on imported fossil fuels decreases. However, critics highlight that in some regions, the initial infrastructure investments have led to temporary spikes in electricity bills. Still, governments argue these short-term increases are offset by long-term affordability.</p>"
+    ],
+    "options": [
+      { "text": "“Declining long-term energy costs for consumers.”" },
+      { "text": "“Reliance on imported fossil fuels decreases.”" },
+      { "text": "“Temporary spikes in electricity bills.”" },
+      { "text": "“Governments argue long-term affordability.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which is the strongest evidence that supports the following claim?<br><strong>Claim:</strong> <i>Sleep deprivation harms academic performance.</i>"
+    ],
+    "options": [
+      { "text": "“A controlled study found that students sleeping fewer than six hours scored 20% lower on memory tests.”" },
+      { "text": "“Some people say they feel tired after staying up late.”" },
+      { "text": "“I usually get better grades when I go to bed early.”" },
+      { "text": "“Teachers often complain that sleepy students do not concentrate well.”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which is the best analysis for the following:<br><strong>Claim:</strong> Volunteering builds stronger communities.<br><strong>Evidence:</strong> Neighbourhoods with higher volunteer participation report lower crime rates and stronger social networks."
+    ],
+    "options": [
+      { "text": "Neighbourhoods with volunteers also host more festivals and community fairs." },
+      { "text": "Volunteers often develop leadership skills that help them in their personal careers." },
+      { "text": "Volunteering can sometimes be time-consuming and exhausting for participants." },
+      { "text": "Lower crime and stronger networks show that volunteering strengthens trust and cooperation, which are the foundation of community stability." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Fill in the Blank:<br><p>After working tirelessly to support her community during the crisis, she received a national award for her _______ service.</p>"
+    ],
+    "options": [
+      { "text": "prostrate" },
+      { "text": "meritorious" },
+      { "text": "contemplating" },
+      { "text": "dishonourable" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What does the word <strong><u>prostrate</u></strong> mean in the following sentence?<br><p>Exhausted from the long journey, the soldier lay prostrate on the ground, unable to rise.</p>"
+    ],
+    "options": [
+      { "text": "Worthy of honour or recognition" },
+      { "text": "Lying stretched out on the ground, face down" },
+      { "text": "Thinking carefully about a decision" },
+      { "text": "Lacking energy or courage" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Use the correct word to fill in the blank:<br><p>Before making such a serious choice about her career, she spent days _______ the possible outcomes and consequences.</p>"
+    ],
+    "options": [
+      { "text": "prostrate" },
+      { "text": "meritorious" },
+      { "text": "contemplating" },
+      { "text": "trivialising" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What is the meaning of the word <strong><u>meritorious</u></strong>?"
+    ],
+    "options": [
+      { "text": "Worthy of praise or reward" },
+      { "text": "Lying flat on the ground" },
+      { "text": "Thinking quietly about possibilities" },
+      { "text": "Causing shame or embarrassment" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
